@@ -12,7 +12,7 @@ fn main() {
 
     let mut out = String::new();
     for (i, ch) in text.chars().enumerate() {
-        out.push_str(colors[i % colors.length]);
+        out.push_str(colors[i % colors.len()]);
         out.push(ch);
     }
 
