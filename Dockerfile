@@ -1,4 +1,3 @@
-# Stage 1: Build Rust binary
 FROM rust:1.83-slim AS builder
 WORKDIR /app
 
@@ -7,7 +6,6 @@ COPY src ./src
 
 RUN cargo build --release
 
-# Stage 2: Minimal runtime image
 FROM debian:bookworm-slim
 WORKDIR /app
 
